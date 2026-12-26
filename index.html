@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Postmark</title>
+<meta name="description" content="Make a vintage-style postcard with a drawn landscape, a stamp and a real postmark, write the back, flip it and save it.">
+<meta property="og:title" content="Postmark">
+<meta property="og:description" content="Make a vintage-style postcard with a drawn landscape, a stamp and a real postmark, write the back, flip it and save it.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/postmark-cards/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/postmark-cards/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9573F">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desk"><div class="card"><div class="in" id="in"><canvas id="fr" width="1800" height="1200" role="img" aria-label="Front of the postcard"></canvas><canvas id="bk" width="1800" height="1200" role="img" aria-label="Back of the postcard"></canvas></div></div><div class="a"><button id="fl">Turn it over</button><button id="nw">New view</button><button id="dl">Save both sides</button></div></main>
+<aside><h1>Postmark</h1><b>Place</b><div class="o" id="pl"></div><b>Time of day</b><div class="o" id="td"></div><label>Greeting<input id="gr" maxlength="22"></label><label>Message<textarea id="ms" maxlength="420"></textarea></label><label>To<textarea id="to" style="height:84px"></textarea></label><label>Posted in<input id="ci" maxlength="18"></label></aside>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
